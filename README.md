@@ -1,0 +1,2 @@
+# servidor
+servidor da galera 
